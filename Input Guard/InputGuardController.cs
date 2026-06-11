@@ -249,7 +249,6 @@ namespace InputGuard
                 return false;
             }
 
-            playerInput.BladeAngleInput.ServerValue = clampedValue;
             return true;
         }
 
@@ -526,11 +525,6 @@ namespace InputGuard
             List<ulong> targetClientIds = new List<ulong>();
             foreach (ulong clientId in networkManager.ConnectedClientsIds)
             {
-                if (clientId == ownerClientId)
-                {
-                    continue;
-                }
-
                 if (IsClientCompatible(clientId))
                 {
                     targetClientIds.Add(clientId);
