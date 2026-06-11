@@ -2,6 +2,8 @@
 
   <PropertyGroup>
     <TargetFramework>net4.8</TargetFramework>
+    <AssemblyName>InputGuard</AssemblyName>
+    <RootNamespace>InputGuard</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
@@ -15,14 +17,14 @@
 
   <!-- Exclude decompiled game source from compilation. Keep it as None so it remains visible in IDE. -->
   <ItemGroup>
-    <Compile Remove="Code Sources\**\*.cs" />
-    <None Include="Code Sources\**\*.cs" />
+    <Compile Remove="CodeSources\**\*.cs" />
+    <None Include="CodeSources\**\*.cs" />
   </ItemGroup>
 
   <Target Name="PostBuildMoveDll" AfterTargets="Build">
     <PropertyGroup>
-      <TargetDir>F:\Steam\steamapps\common\Puck\Plugins\Template Mod</TargetDir>
-      <WorkshopDir>F:\Downloads\SteamWorkshopUploader\WorkshopContent\Template Mod</WorkshopDir>
+      <TargetDir>F:\Steam\steamapps\common\Puck\Plugins\Input Guard</TargetDir>
+      <WorkshopDir>F:\Downloads\SteamWorkshopUploader\WorkshopContent\Input Guard</WorkshopDir>
     </PropertyGroup>
 
     <MakeDir Directories="$(TargetDir)" />
